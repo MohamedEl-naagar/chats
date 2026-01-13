@@ -1,0 +1,4257 @@
+[
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "notifications@bevatel.com <notifications@bevatel.com>\tTue, Jan 13, 2026 at 1:09 AM"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل. Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الدعم الفني ل.. ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "المزيد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "2-الدعم الفني ل..؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "المزيد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "3- اختر القسم المطلوب:"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تفاصيل الحساب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ادخل رقم الحساب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "احتاج تعديل على الشات بوت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Acc800"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تعديل على سيناريو الرد الالي لشركة اساس مكين Acc800"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تعديل على الشات بوت : 1️⃣المشاريع المتاحة اضافة •حي الياسمين• ⬅️•أدوار مكين 53• لمعرفة المزيد تفضل بزيارة الرابط 🔗 ‏https://bit.ly/49WMtjQ"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اضافة •حي جرير• ◀️•شقق مكين 48• لمعرفة المزيد تفضل بزيارة الرابط 🔗 ‏https://bit.ly/3viW99R"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "( حذف مشروع 31 ليرموك )"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حذف خيار ( اليرموك ) عند اختيار الحي المناسب. اضافة ( حي الياسمين ) ( حي جرير ) عند اختيار الحي المناسب."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "4️⃣مشاريع تحت الإنشاء حذف الموجود واضافة التالي فقط. مكين 54 - شقق للتأجير - حي الياسمين مكين 56 - شقق تمليك - حي العارض"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed Khaled"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم تفضل استاذي كيف اقدر اساعدك؟"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل. Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الدعم الفني ل.. ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بيفا سوشيال 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجي الانتظار و سيقوم أحد من فريق بيفاتيل سوشيال بالرد عليك."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اهلا بك .. معاك فريق السوشيال .. كيف اقدر اساعدك ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "انا فاتحه تطبيق بيزنس شات على الجوال ( ايفون ١٥ )"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "والاشعارات صارت ماتوصلني اذا ارسل العميل رسالة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "سابقًا كان يطلع صوت ويهتز الجوال ويجي اشعار عند وصول رسالة جديدة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اليوم ماتشتغل الاشعارات"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "سويت تسجيل خروج من البرنامج ودخلت ثانية وما انحلت المشكلة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أساس مكين / Acc800"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed Khaled"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لحظات جارى متابعه الامر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed Khaled"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بعد المراجعه تم التاكد من الوجود بالمشكله على الحساب و تم اخبار القسم التقنى المختص بذلك لمراجعه الامر و حلها بشكل نهائى"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "المشكلة ما انحلت الى الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "في انتظار حلها حالياً من القسم المختص استاذه رنا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بنخبر حضرتك فور حلها إن شاء الله"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مرحبا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل. Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لم نتلق الاختيار الصحيح يرجي اعادة المحاولة. ❌"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "📝مدير الحساب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجي الانتظار و سيقوم مسؤل الحساب بالرد عليكم بعد لحظات."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هذي الطلبات من عندكم؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اهلا بحضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل هذه بخصوص صفحه الفسبوك ام حساب مدير الاعمال"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "و هل هذه الارقام مضافه بحساب مدير الاعمال؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Second No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 5 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مرحبا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "📝مدير الحساب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 📝مدير الحساب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لم يتم الاختيار بشكل صحيح يرجي اعادة الاختيار من السؤال التالي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 📝مدير الحساب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ليش الرسالة ماتوصل للعميل؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حساب شركة اساس مكين Acc800"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن الضغط على علامة التعجب وارسال اسكرين"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 10 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مافهمت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "والصوت غير واضح"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اكتب الكلام كتابة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن الفتح من متصفح خفي والتجربه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل ظبط الامر معك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 10 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support EN"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Choose the required section"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️Technical support"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support EN"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Select the required section"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Business Chat 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support EN"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Please provide a brief description of the issue you are facing in a single text message to ensure the conversation is transferred to a specialized engineer to ensure your issue is resolved as quickly as possible."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "عربي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support EN"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Please be patient, a member of the Bevatel Business Chat team will respond to you soon. We are currently following up with other customers, but we assure you that we will respond to you as soon as possible. We appreciate your patience."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Eng.Eslam Mourad"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وعليكم السلام ورحمة الله وبركاته. كيف يمكنني مساعدتك اليوم؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hagar Hassan"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك معى ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "78579 ابيكم تعملون على هذي التيكت بأسرع وقت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hagar Hassan"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لحظات فضلا بشيك من خلالى"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hagar Hassan"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "جارى العمل عليها من جانب القسم المختص فور الانتهاء سيتم الرد على حضرتك عبر الايميل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 10 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support EN"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Choose the required section"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️Technical support"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support EN"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Select the required section"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Business Chat 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Youstos"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اهلا بك كيف اقدر اساعدك ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بخصوص التقارير"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شركة اساس مكين Acc800"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Youstos"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بخصوص البيزنس شات ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايه نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Youstos"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لحظات وسيتم تحويلك للقسم المختص"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لكن للاسف تيم البيزنس شات ليس مداوم الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هيتم الرد علي حضرتك في الصباح في اقرب وقت عند بدأ دوامهم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "باختصار : ابيكم تفصلون لي كل قسم عن الثاني بحيث يكون فيه تقرير خاص منفصل لقسم الايجار تقرير خاص منفصل لقسم المبيعات تقرير خاص منفصل لقسم الصيانة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تقرير خاص منفصل لعدد المحادثات اللي رد عليها كل موظف"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الموظف احمد كم رسالة رد عليها في قسم الصيانة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الموظف خالد كم رسالة رد عليها في قسم الصيانة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الموظف عمر كم رسالة رد عليها في المبيعات"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وهكذا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب ابيك تشتغلون لي على الجزء الاول من الڤويس"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "انو يكون لكل قسم تقرير خاص"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وترا كلهم تحت رقم واحد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لكن ابي لكل قسم تقرير خاص"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايه فيه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "٦ اقسام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لكن هنا ما يطلع لي الا ٤ اقسام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "businesschat@bevatel.com"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بيتم الارسال علي هذا الايميل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وش اكتب بالضبط في الايميل ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "انا ابي لكل قسم تقرير منفصل خاص"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تكتبي لنا اسماء الوسوم الي تم اضافتها من جانبكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مع التوضيح انه تريدي ربط الاقسام الموضحه بكل ليبل علي اساس اول ما العميل يختار اي قسم يتم اضافته في الليبل الخاص به"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وش يعني اسماء الوسوم مافهمت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "انتم فاهمين انا وش ابي لكن انا مافهمت مصطلحاتكم فسهلوها علي واكتبوا لي رساله اضعها بالايميل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك اول شئ تنشئ الوسوم او الليبل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ثاني شئ ترسلي لنا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "برجاء وضع خاصيه عند احتيار العميل اي قسم ك الايجار او المبيعات يتم تحويل المحادثه الي لليبل الخاص بها"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "دي الرساله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بس لازم تنشئ الوسوم الاول"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كيف انشئها؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ما تقدرون تنشونها انتم؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Eng.Eslam Mourad"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بالنسبة للوسوم ممكن يتم انشائها من خلال اعدادات المنصة و بعد ذلك حضرتك بتتخبرنا بالوسوم الخاصة بكل قسم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اشرح اكثر طريقة انشاء الوسوم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "https://drive.google.com/file/d/1MHmNJRrkZB_A4cWDX-6Dd7RBKGhJIAwR/view?usp=sharing"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "فضلا اتبع هذا الفيديو من الدقيقة 7:45 بيوضح طريقة عمل الليبل والليبل هذا عبارة عن تصنيف نقدر نضيفه للعملاء"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 10 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "📝مدير الحساب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجى الانتظار، وسيقوم مدير الحساب بالرد عليكم قريبًا. نحن حالياً نتابع مع عملاء آخرين، ولكن نؤكد أنه سيتم الرد عليكم في أسرع وقت ممكن.، نقدّر صبركم🙏."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تم انشاء الوسوم وابلاغكم بها لكن مازالت المشكلة قائمة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم اهلا بحضرتك ممكن ايضاح ةكثر المشكله الحاليه باي خطوة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم اهلا بحضرتك ممكن ايضاح ةكثر المشكله الحاليه باي خطوة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم اهلا بحضرتك ممكن ايضاح ةكثر المشكله الحاليه باي خطوة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم اهلا بحضرتك ممكن ايضاح ةكثر المشكله الحاليه باي خطوة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم اهلا بحضرتك ممكن ايضاح ةكثر المشكله الحاليه باي خطوة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كيف اعرف كم اجمالي عدد العملاء اللي اختاروا قسم المبيعات خلال شهر اغسطس ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "انا رابطتها"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك رابطها كجوجل شيت ولا كليبل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "سؤال"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "متى يبدأ حساب وقت الرد هل هو من بداية ارسال العميل للرسالة الاولى ؟ او يبدأ من عند ايقافي للرد الالي ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بيتم الحساب بناء على اول رسالة ارسلها العميل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "واذا كان مافيها تدخل بشري كلها رد الي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كيف ينحسب الوقت؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يعني محادثة وصلت الساعة 4 العصر 4:01 رد عليها الرد الالي."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "انا جيت قفلت المحادثة الساعة 8 الليل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كم يصبح متوسط وقت الاستجابة في هذي المحادثة ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل وضحت هذة النقطة ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل الامور واضحة الان ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 10 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجى الانتظار، وسيقوم أحد أعضاء فريق بيفاتيل بيزنس شات بالرد عليكم قريبًا. نحن حالياً نتابع مع عملاء آخرين، ولكن نؤكد أنه سيتم الرد عليكم في أسرع وقت ممكن.، شكرا لتفهمكم🙏."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مرحبا فيما يخلص الرد الالي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed Khaled"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن توضيح المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ابيها مثل كذا بالضبط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اسم المشروع فوق وتحت الحي ونوع المشروع"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "واذا اختار العميل المشروع يرسل له الملف pdf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed Khaled"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هذا رابط يحتوي على فيديوهات شرح طريقه عمل الشات بوت https://drive.google.com/drive/folders/1IQWVjZrVMtP3l_eY6bSuksyjS2SOA1CG مع العلم أن أخر فيديو تطبيق عملى لتنفيذ سيناريو شات بوت بالكامل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لو ما قدرت تسوى البوت businesschat@bevatel.com ارسل التعديل على الايميل و سيتم المتابعه مع حضرتك من على الايميل كابلاغكم بالانتهاء وقت الانتهاء منه نرجو ارسال مع الايميل رقم الاكونت الخاص بكم و المده المتوقعه لتنفيذ البوت بتكون من 3 الى 5 ايام عمل و نرجو ارسال البوت بصيغه وررد او جوجل دوكمنت لسهوله التعامل معه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed Khaled"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مع ارسال هذه الصورة لنا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed Khaled"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتوضيح المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 10 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ماقدرت ارسله ايميل عشان الملفات كبيره ممكن ارسله لكم هنا وانتم تنفذونه؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجى الانتظار، وسيقوم أحد أعضاء فريق بيفاتيل بيزنس شات بالرد عليكم قريبًا. نحن حالياً نتابع مع عملاء آخرين، ولكن نؤكد أنه سيتم الرد عليكم في أسرع وقت ممكن.، شكرا لتفهمكم🙏."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اهلا بك كيف اقدر اساعدك ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بعدل على سيناريو الرد الالي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وجيت برسل لكم ايميل يشمل كل التعديلات"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لكن مارضى ينرسل الايميل بسبب الملفات الثقيلة الموجودة فيه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل ممكن ارسل لكم التعديلات هنا وانتم تنفذونها؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك ممكن تقسم الملفات وارسل اكتر من مره"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اي استفسار اخر عند حضرتك الى الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حاولت اقسم الملفات لكن الملف الواحد يحتوي على ٢٠ صفحة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حتى مع تقسيم الايميلات ثقيل ومايوصل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اذا فيه مجال ارسل لكم هنا بالواتساب وتنفذونه افضل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك ممكن تضغطهم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لاني العمل علي الشات بوت بيكون من الايميل فقط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 10 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجى الانتظار، وسيقوم أحد أعضاء فريق بيفاتيل بيزنس شات بالرد عليكم قريبًا. نحن حالياً نتابع مع عملاء آخرين، ولكن نؤكد أنه سيتم الرد عليكم في أسرع وقت ممكن.، شكرا لتفهمكم🙏."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ارسلت طلب تعديل على سيناريو الرد الالي ارسلته على ايميلكم بس ماجاني رقم التذكرة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام بالفعل الايميل وصل وهيتم المتابعة وتحديث الامر مع حضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تأكد انه وصل وجاري العمل عليه لان ماجاني رد منكم ولا جاني رقم التكت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بالفعل وصل متقلقش حضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لو ما وصل باكد مع حضرتك لااعادة الارسال"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اي استفسار اخر عند حضرتك الى الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرًا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العفو تحت امرك موفقين"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكراً لتواصلك مع بيفاتيل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ًو نتمنى لك يوما سعيدا"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجى الانتظار، وسيقوم أحد أعضاء فريق بيفاتيل بيزنس شات بالرد عليكم قريبًا. نحن حالياً نتابع مع عملاء آخرين، ولكن نؤكد أنه سيتم الرد عليكم في أسرع وقت ممكن.، شكرا لتفهمكم🙏."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اهلا بك كيف اقدر اساعدك ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "CRM"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مرحبا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طلبت منكم تعديل على سيناريو الرد الالي لشركة اساس مكين Acc800"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ولم يتم تنفيذه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك ارسلت امتي ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ارسلتها امس وقالوا لي اليوم عدلناها"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لكن دخلت وما حصلت تعديل ولا تغيير"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام هراجع من خلاالي وههرد علي حضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "التأجير التجاري والتأجير السكني لم يتم تنفيذه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "التأجير التجاري يندرج تحته ملفين لم تتم اضافتهم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "عند اختيار العميل لقسم الإيجار فضلًا وضع اختيارين"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "التأجير التجاري"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "التأجير السكني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🔴عند اختيار التأجير التجاري يرُسل الملفين التالين تلقائيًا🔴 :"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل تم ارسال الملفين المراد ارفاقهم ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايه نعم تم ارسالها عبر الايميل ولم يتم تنفيذها"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "والان ارسلتها لك واتساب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "* بعد كل خيار يرسل تلقائيًا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "التواصل مع الموظف -"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "انهاء المحادثة -"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "⁠العودة للقائمة الرئيسية -"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "دي تم تنفيذه بعد كل خيار"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "عند اختيار العميل لقسم الإيجار فضلًا وضع اختيارين"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "التأجير التجاري"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "التأجير السكني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🔴عند اختيار التأجير التجاري يرُسل الملفين التالين تلقائيًا🔴 : ملف مكين سكوير ٥١ ملف مكين ٦٥"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "التواصل مع الموظف -"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "انهاء المحادثة -"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "⁠العودة للقائمة الرئيسية -"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "في الايميل الي حضرتك ارسلته وضحت ملف واحد فقط يتم ارساله تلقائيا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لكن لو حضرتك حابب اضافه ملف اخر لا يوجد مشكله وضحلنا في الايميل وارسله لنا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مرفقه لكم الملفات بالايميلات"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك باعت الملف في ايميل اخر ومكنتش موضح ان الملفين يضافه عند الاختيار"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لكن لا مشكله بس بأكد علي حضرتك هل الملفين خاصين بالتأجير فقط صحيح؟3"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "قسم التأجير له ٣ ملفات ملفين في قسم التأجير التجاري و ملف واحد في قسم التأجير السكني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "قسم التأجير التجاري ملف مكين ٥١ و ملف مكين ٦٥"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "قسم التأجير السكني ملف ( ملف الايجار ١١-١١-٢٠٢٥ )"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وضحت ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كل شيء مرسل لكم من البداية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لكن ما اقدر ارفقها في ايميل واحد لانها ثقيلة ومساحتها كبيرة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بس تم ارفاقها مسبقًا على ايميلات مستقلة تحت بعضهم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ما اقدر ارسل ايميل واحد الملفات مساحتها كبيرة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ارجو التعاون معي انتم فهمتوا انا ايش احتاج نفذوها بدون تصعيب للامور"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ارسلت ايميل لكن اخطئت فيه كنت بكتب التأجير السكني ولكن كتبت التأجير التجاري"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "قسم التأجير التجاري ملف مكين ٥١ و ملف مكين ٦٥"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "قسم التأجير السكني ملف ( ملف الايجار ١١-١١-٢٠٢٥ )"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام انا هتابع مع القسم المختص وبنفذه لحضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام ممكن حضرتك تجربي الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "التأجير السكني اموره تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بس التأجير التجاري ما حطيتوا الا ملف واحد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "والمفترض ملفين"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تم ارسال ملف ٦٥ بس ملف ٥١ لم يتم وضعه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هوا بس عشان الملف الي حضرتك بعتيه في مشكله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب برجع ارسله ثانيه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممتاز في انتظار حضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بعدما يام الارسال سيتم التعديل فورا وحضرتك تقدري تجربي بعتها مباشره"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 10 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تم الارسال"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Asmaa.Hamdy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تم الاستلام بالفعل الايميلات الخاصه بالتعديلات وسيتم العمل عليه من قبل القسم المختص وسيتم ابلاغ حضراتكم فور تنفيذها من خلال الايميل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرًا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Asmaa.Hamdy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العفو ، موفقين بإذن الله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Asmaa.Hamdy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكراً لتواصلك مع بيفاتيل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ًو نتمنى لك يوما سعيدا"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed Khaled"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اهلا بك كيف اقدر اساعدك ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Second No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 5 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مرحبا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اهلا بك كيف اقدر اساعدك ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك معي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Second No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 5 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجى الانتظار، وسيقوم أحد أعضاء فريق بيفاتيل بيزنس شات بالرد عليكم قريبًا. نحن حالياً نتابع مع عملاء آخرين، ولكن نؤكد أنه سيتم الرد عليكم في أسرع وقت ممكن.، شكرا لتفهمكم🙏."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اهلا بك كيف اقدر اساعدك ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "معك رنا من شركة اساس مكين Acc800"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طلبت تعديل على سيناريو الرد الالي لواتساب شركتنا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وقالوا تم وفي الواقع لم يتم التنفيذ !"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "استاذن حضرتك ارسال التعديل المطلوب علي الايميل الخاص بنا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مع توضيح النقاط التي لم تعدل بالفعل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "businesschat@bevatel.com"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تم ارسال"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممتاز"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الرد بيكون من خلال باذن الله في اقرب وقت علي الايميل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 10 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجى الانتظار، وسيقوم أحد أعضاء فريق بيفاتيل بيزنس شات بالرد عليكم قريبًا. نحن حالياً نتابع مع عملاء آخرين، ولكن نؤكد أنه سيتم الرد عليكم في أسرع وقت ممكن.، شكرا لتفهمكم🙏."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تم ارسال ايميل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "John.Ashraf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "استاذنك تردي علي نفس الemail المبعوت لحل المشكلة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رديت امس وما صلحتوها"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed Khaled"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وصل لنا بالفعل الايميل الجديد و سيتم العمل على التعديلات و الرد من على الايميل بعد الانتهاء من التعديل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 10 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ماتم التعديل الى الان !!"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لم يتم التعديل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "التعديل علي الرد الالي بياخد من 3الي5 ايام عمل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 10 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "انتهت ٥ ايام عمل انا مرسله من يوم الاثنين ٢٢ ديسمبر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن ترسل لي رقم التيكيت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك معي ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رنا الهدلق - شركة وثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "خلاص شكرًا"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Powered by Bevatel Business Chat"
+    }
+  ]
+]

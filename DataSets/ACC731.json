@@ -1,0 +1,7810 @@
+[
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "notifications@bevatel.com <notifications@bevatel.com>\tMon, Jan 12, 2026 at 9:39 PM"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مرحبا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجى الانتظار، وسيقوم أحد أعضاء فريق بيفاتيل بيزنس شات بالرد عليكم قريبًا. نحن حالياً نتابع مع عملاء آخرين، ولكن نؤكد أنه سيتم الرد عليكم في أسرع وقت ممكن.، نقدّر صبركم🙏."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ابي ارسل برودكاست للعملاء ماعرفت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل حضرتك انشأتي القالب في حساب مدير الاعمال"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بعدين؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "من فيس بوك او ايش"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "من حساب مدير الاعمال"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "meta business suite"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هنعمله مزامنه علي المنصه وهبعت لحضرتك فيديو به الطريقه ثم ارسال البرودكاست"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "انتظرك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ضبط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "?"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك تريدي ان ارسل فيديو كيفيه المزامنه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "من البدايه للنهاية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "انتضرك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "برجاء اتباع هذا الملف لانشاء القالب في حساب مدير الاعمال اولا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الي بعده"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الخطوة الي بعدهااا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مرحبااااا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed Khaled"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لحظات معي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بسرعه الله يعافيك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed Khaled"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بالنسبة للقوالب الى اتوافق عليها من مدير الاعمال و ما تظهر بالمنصه من حساب الادمن على المنصه هندخل على الاعدادات و من ثم الى قنوات التواصل ندخل على اعدادات الواتس نضغط على كلمه القوالب من فوق و ستظهر كلمه مزامنه نضغط عليها و ننتظر لحين تحديث الوقت الى جمب كلمه مزامنه مع الوقت الحالى سنجد القوالب الجديده على المنصة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed Khaled"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "https://drive.google.com/file/d/1YmOu2j_vP79xEGwcG4ex0R-J2k_jTGGB/view?usp=drive_link"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الفيديو بيوضح طريقة انشاء حملة من على المنصة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Second No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 5 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مرحبت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مرحبا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجى الانتظار، وسيقوم أحد أعضاء فريق بيفاتيل بيزنس شات بالرد عليكم قريبًا. نحن حالياً نتابع مع عملاء آخرين، ولكن نؤكد أنه سيتم الرد عليكم في أسرع وقت ممكن.، نقدّر صبركم🙏."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كم الوقت المستغرق يطلع فيه الكامبين في بيفاتيل ؟ من فيسبوك ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طول ما ظهر لي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وليش البرودكاست يطلع لناس وناس لا ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ابي يوصل للجميع"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يارب تردون !"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ماطلع القالب هنا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لي نص ساعه الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل حضرتك عملت مزامنة للقالب حتى يظهر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وين احصل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك فقط اتبعى الخطوات فى الفيديو بيتم الوصول لخطوة المزامنة ويظهر القالب فورا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكراااااااا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الشكر لله هذا واجبي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 10 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب ارسلى انى ديسك لان بحتاج افتح حساب الفيسبوك المربوط عليه الرقم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اوكي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بتدخل؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طلعت؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "فصل وارسلت مرة اخرى"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الانى ديسك بيفصل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل جدة الشبكة لدى حضرتك مستقرة ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "عيد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نفس المشكلة ايضا ممكن تغيير الشبكة فضلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ثواني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "غيرت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يلا بليز"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ارسلت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مكتوب مشكلة في الميديا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "قديمه الحمله هذي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "صحيح"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ما حجم الصورة الموجودة فى القالب؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "فديو"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طلعت؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كم حجمه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تشوف معايا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الشاشه؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "15.7"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يلا عمر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هذة هى الاحجام المتاج بها من ميتا للارسال"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يلا نبدا؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ابي اخلصه علشان اطلع من المكتب 🥲"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "دقيقة بالضبط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايه شوف غريب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🙂"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ياا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "خليك م"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "معاب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "معك ارفقى البيانات فقط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "غريب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "دقيقه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام كدة ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب ممكن صوره"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "على الاقل؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "فيه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لينك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لحظه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شوف"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام ممتاز نرفقه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "صح كدا؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شفت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ع"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يوه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "غريبه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "معايا؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ليش الموقع علط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حمدللع"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نكمل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "خلاص"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ارسله؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وينك عمر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ثواني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ادخل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اني دسك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ليه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هي فيزا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "فى هذة الحالة يجب تغييرها"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ماعندي غيرها"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "والحل؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هو يوجد عدم قبول بالبطاقة هذة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "المتاح الان الاستكمال بالبطاقة القديمة الى حين توفير واحدة جديدة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "معايا؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "معك البطاقة مازالت غير مقبوله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "صبر ايوب :)"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بشوف"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "عمر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "خلك معاي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لاتروح"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "احيانا ما بيقبل بعض انواع البطاقات"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "منتظر حضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ضبط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام ارسلت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقبلى الانى جيسك فضلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "النت؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الحملة السابقة تم ارسالها لاى ليبل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بغير لك الشبكه ثواني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للكل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بدون لايبل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بعد تغيير الشبكة اعلميني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "عيد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "عمر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يلا!"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نفس المشكلة ايضا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب ممكن حضرتك تغلقى الانى ديسك كامل ثم نفتح مرة اخرى"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب بيصل على الايميل اللى بيتم من خلاله تسجيل الدخول ملف بحتاج ننزله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هذا؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم هذا هو محتاج ننزله على الجهاز"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تفضل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يلا 🥲"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "محتاج الملف يتم تنزيله على الجهاز"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ضبط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "باقي الليبل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كمل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كويس"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "😍😍😍"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بليز"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام معك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "عادي صح"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ولا متاخر؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نتوكل على الله؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يلا؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "إن شاء الله بتضبط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بسم الله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "عمر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يعطيك الف عافية يارب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الله يعافيكى"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نزل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "خلاص"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كذا؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 10 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مرحبا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن اتكلم مع المهندس عمر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لم يتم الاختيار بشكل صحيح يرجي اعادة الاختيار من السؤال التالي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لم يتم الاختيار بشكل صحيح يرجي اعادة الاختيار من السؤال التالي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجى الانتظار، وسيقوم أحد أعضاء فريق بيفاتيل بيزنس شات بالرد عليكم قريبًا. نحن حالياً نتابع مع عملاء آخرين، ولكن نؤكد أنه سيتم الرد عليكم في أسرع وقت ممكن.، نقدّر صبركم🙏."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن اتكلم مع المهندس عمر؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الحساب عندي واقف تماما"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن القبول فضلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ماجاني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طلب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مو فاهمه ايش المشكله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب ممكن نضيف فيزا اخري لو متاح"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "قاعد يسحب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "سحب مني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شراء عبر الانترنت بطاقة ائتمانية: 0667 بمبلغ :3.89 SAR لدى :FACEBK *LM9UW2VGX2 في :13:40 25-09-2025 الدولة: IRL رسوم العمليات الدولية: 0.09 سعر الصرف:1.0 الرصيد المتاح :SAR 659.06 إجمالي المبلغ المستحق:37790.59 SAR"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن فتح بيفاتل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لحظه ابي ادفع"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ليش تعطل ؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الحساب خد حظر للاسف"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كيف يعني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟؟؟؟؟؟؟؟؟؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لحظه بشوف مع حضرتك في الاني دسك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كيف كذا 💔💔💔💔💔"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مسويه كل الخطوات مع م عمر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كيف ينحظر الحساب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن لينك الوقع الاكتروني فضلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "برفع لحضرتك تيكيت الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن الموقع الكترون علشان اضيفه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الان ارسلت لحضرتك طلب مراجعه من ميتا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "معاك شفت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كم مره بترفع؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بتاكد من الوقع فقط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الموقع"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "hi Team,"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "our policy meet the WhatsApp Business policies as we don't use any of (Illegal products or services, Drugs, whether prescription, recreational, or otherwise, Tobacco items and related paraphernalia, Alcohol, Unsafe ingestible supplements, Weapons, ammunition, or explosives, Animals, Adult products or services, Body parts and fluids, Medical and healthcare products, Items or products with overtly sexualized positioning, Real money gambling services, Dating services, Products or items that facilitate or encourage unauthorized access to digital media, Digital and subscription services, including links to or processing of any subscription sales, renewals, or upgrades, Business models, goods, items, or services that we determine may be or are fraudulent, misleading, offensive, or deceptive, or may be or are exploitative, inappropriate, or exert undue pressure on targeted groups, Real, virtual, or fake currency"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": ", Third-Party Infringement)"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "we just using WhatsApp Business API to help people to solve their issue and Facilite the communication to the customers."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "and you can check our website from here:"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "thank you for your time."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "are fully aware of WhatsApp Business Platform Policy Enforcement"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن اخذه كوبي واضافته"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام الان تم رفع الطلب وباذان يردوا علي حضرتك في خلال 48 ساعه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "انحذف الحساب كله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "واللوقو"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وكل شي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حتئ مانقدر نستقبل اي محادثه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "عندما يتم فك الحظر بيرجع باذن الله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وان شاء الله هيتم فك الحظر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "علي الايميل المرتبط بالحساب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كيف"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اتاكد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اي ايميل؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن قبول الاني دسك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "علشان التوضيح"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "‏عيد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ماعرفت ‏أي إيميل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لحظه فضلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "غلط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الموقع"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "خلنا نعدله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "غلط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "https://salla.sa/vervespa.net"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الواضح امامي اني ده متجر الكتروني وليس موقع"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هو المتجر تبعنا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ماعندي غيره"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اعمل حفظ ولا لا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يارب ترد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "https://business.facebook.com/business-support-home/205346687237990/2586765718350892/"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك هنتابع الطلب من خلال هذا الينك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وين"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هذا الينك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "صحيح"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "‏قد صار لكم زي كذا قبل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "‏وكم المدة بعدها تصلح؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وتم فك الارقام وان شاء الله يتم فك احظر من ميتا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "المفروض خلال 48 ساعه باذن الله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اي استفسار اخر عند حضرتك الى الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 10 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نشوف"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الموضوع"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجى الانتظار، وسيقوم أحد أعضاء فريق بيفاتيل بيزنس شات بالرد عليكم قريبًا. نحن حالياً نتابع مع عملاء آخرين، ولكن نؤكد أنه سيتم الرد عليكم في أسرع وقت ممكن.، نقدّر صبركم🙏."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اهلا بك كيف اقدر اساعدك ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "متى تتوقع الرد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "!!"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الرد بيكون خلال 48 ساعة تقريبا كحد اقصيى وبيصل لحضرتك على الايميل الرد مباشرة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 10 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اهلا بك معك فريق البزنس شات كيف اقدر اساعدك ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شوفوا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مايفتح"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "!!!"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن توضيح المشكله فضلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مين معاي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طارق ولا عمر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ولا مين؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بشمهندسه خلود مع حضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اساليهم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حسابنا محظور"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "من فيسبوك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كملنا ٢٤ ساعه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شغلي متوقف !!!"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هما للاسف غير مداومين بس اخر شئ انه تم رفع تيكت الي ميتا بفك الحظر صحيح"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اخر شي وصلني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هذا خاص بالقوالب ولا علاقه له بالحظر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وطلب الحظر بيتم الرد من 24 ساعه الي 48 ساعه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ماجاني اي ايمل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن نرجع نرسله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ما المتوقع بييجي ايميل او رد في خلال ال 48 ساعه بعد كده بنبتدي نشوف ايه الاجراء المتبع لو ما تم الرد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "احد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يدخل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ردوا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لا اتصال"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ولا هنا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ردوا!!"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟؟؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هما للاسف ردوا بالرفض ممكن اني ديسك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حسبي الله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ونعم الوكيل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هاخد بيانات حضرتك وهنرفع تيكت من خلالنا ان شاء الله مع ميتا لا تقلق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن بس اني ديسك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ادخلوا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ردوووووو"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لحظه بدخل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "1099726199"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "سويت تحقق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "قيد المراجعه الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "معايا؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب تصرفوا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بليز"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اوكي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "معليش"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "جربي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن عادي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "جربيييي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حاضر اديني دقيقه اجرب من خلالي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للاسف غير متاح رفع تذكره ليهم اليوم ممكن نجرب غدا بردو لو نفع تمام منفعش هنرسل ان شاء الله يوم الاحد علطول"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ردي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بليز !!!"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "خلود"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ردي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "برسلك والله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Verve Sp رقم الجوال الي عندي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بليز"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ندخله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "داه عليه واتساب بيزنس صح"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مدري"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام هحتاج بس الجوال الرئيسي الي عليه الوانساب بيزنس علشان عند الربط بنفتح كاميرا ونعمل سكان للكود"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "عادي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الي تحتاجينه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بنعمله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممتاز جدا هدخل اني ديسك تاني اتاكد بس الحظر علي الحساب كله ولا علي الرقم بس علشان الرقم التاني ميحصلوش مشكله كمان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقبلي فضلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن الايميل والباسورد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "معايا؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "فيه مبلغ علي حضرتك للحساب الاعلاني متاح ندفعه هيفرق معانا جدا في فك الحظر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وين"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تكتبي بس الاسم كامل الي موجود عالبطاقه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كده يبقي الدفع بيتم من داخل الحساب الاعلاني نفسه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هنضيف الرقم الاول وبردو هراجع تاني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "سحب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "خلاص"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "خلود"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "انسحب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام انا بتاكد بس متقلقيش"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكله معلق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شوفي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الحين"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نضيف الرقم يلا؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حالا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شراء عبر الانترنت بطاقة ائتمانية: 0667 بمبلغ :270.68 SAR لدى :FACEBK *DZCA83DHX2 في :15:36 26-09-2025 الدولة: IRL رسوم العمليات الدولية: 6.23 سعر الصرف:1.0 الرصيد المتاح :SAR 295.13 إجمالي المبلغ المستحق:38936.01 SAR"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "فتحت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بيفاتبل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ـمام بدخل تاني علشان الاني ديسك فصل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Ok"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الجوال نفسه جاهز معاكي؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Yes"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايش الخطا؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لاااااا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "علشانه معطل ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "💔💔💔💔💔"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للاسف منفعش علي الحساب داه علشان الحظر الي عليه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "فيه اي حساب مدير اعمال تاني نقدر نربط عليه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "او لو عندك فيسبوك شخصي قديم اعملك عليه حساب مدير اعمال تاني نربط عليه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "فلو تتاكيدلي ويبقي فيه حساب فيس بوك هيوفر علينا وقت كتير"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "معاكي خدي وقتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اه عادي جدا ممكن نستغله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "خليك سريعه معايا بليز"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بسمع ثانيه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ولا؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام نبدا يالا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن الويبسايت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام ان شاء الله هنضيفخه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ترسلهولي هنا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ارسليلي الويب سايت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "https://salla.sa/vervespa.net"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تاكدي معاي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن سكان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "معاكي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام مع حضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام جدا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "خدي وقتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ضبط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ضبط ؟؟؟؟ 😍😍😍"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هنضيف بس فيزا عليه وخلاص"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "خدي وقتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "عادي ينفع لا مش شرط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "غريب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لان انا كنت حاطه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كم بطاقه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "في الحساب القديم داه حساب جديد يعتبر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "معايا؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مع حضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل تم اضافه الفيزا؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ثانيه بس اتاكد انه كله تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لسه مفيش اي فيزا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام حاضر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام كده كله تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نبدا ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اه تقدري تبداي ان شاء الله بالتوفيق يارب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "!!"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل هذا على. الحساب القديم المحظور ؟!"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل تم التقديم على طلب توثيق فيظهر هذا ؟!"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ارفعوا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طلب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مره ثانيه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اى طلب حضرتك تقصدي؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "فك حظر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام براجع على الامر مع الفريق المختص برفع الطلبات الى ميتا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ترفعون"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "من حسابي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مين معاي ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مع حضرتك عمر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "عمر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "صار لي حضر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بعد الدعايه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "!!"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وكل شغلي واقف الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "من الممكن العملاء جزء منهم سوى حظر على الرقم فتوقف"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طالع"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مخالف"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للانظمه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مخالف للسياسات بها اكثر من شئ من ضمنها ان العملاء حظروا الرقم فيعتبر بالنسبة لهم مخالف للانظمة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ما اعرف"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الوضع منشل عندي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "متفهم حضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حاليا رفع التيكت ومراجعة الحساب من ميتا هو الحل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بتدخل any desk ?"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام ممكن اراجع اذا الحساب مسموج له نرفع تيكيت من خلال حضرتك بشكل مباشر ام يجب الرفع من خلالنا فقط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بتدخل الان؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم اذا متاح"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ادخل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ارسلت الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بهذا الشكل الحسا بغير مسموح له رفع التيكيت بشكل مباشر فهيتم الرفع من خاللنا بهذا الشكل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "متفهم حضرتك وبالفعل التيكيت هى والوسيله الوحدية بعدما رفضوا طلب المراجعة من الحساب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وحاليا بننتظر يردوا على التيكيت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ارفع"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "من عندك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام بيتم الرفع"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اول"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ماترفع"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بلغني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هو فقط الرفع بيكون من فريق مختص وحاليا هو غير مداوم اليوم ولكن بخبرهم بشكل عاجل محاولة الرفع اليوم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لوسمحت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اليوم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العفو تحت امرك فى اى وقت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ردوا عليك؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لا فى انتظار ردهم برفع التيكت وبيكون على مدار اليوم غن شاء الله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وش"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "صااااار"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟؟؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بنعتذر لحضرتك لما يردو علينا هنبلغ حضرتك انشاء الله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "متئ يعني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شغلي واقف !!!!"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ارسلت طلب استعجال لهم وفي اقرب وقت باذن الله هرد علي حضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مرحبا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايش صار ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "خلص اليوم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم اهلا بحضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مازالنا بانتظار رد دعم ميتا وبنحديث حضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وش صار"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رفعتوا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تيكت ؟؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اليوم الاحد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ردوا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Tarek.Abdelraouf"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم اهلا بحضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مازالنا بانتظار رد دعم ميتا وبنحديث حضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يعني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رفعتوا تيكت ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "داوم رفع التيكت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Asmaa.Hamdy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بناءا علي المكالمه الهاتفيه تم توضيح انه تم بالفعل تم رفع تيكت الي ميتا وافي انتظار ردهم ان شاء الله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اي استفسار اخر عند حضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Second No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 5 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مرحبا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايش صار"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجى الانتظار، وسيقوم أحد أعضاء فريق بيفاتيل بيزنس شات بالرد عليكم قريبًا. نحن حالياً نتابع مع عملاء آخرين، ولكن نؤكد أنه سيتم الرد عليكم في أسرع وقت ممكن.، نقدّر صبركم🙏."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اهلا بك كيف اقدر اساعدك ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ردوا عليكم؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟؟؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لسه للاسف منتظرين الرد والله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مرحبا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايش صار"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كملنا يوم كامل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بناء علي المكالمه الهاتفيه تم الاستعجال للتيكت وان شاء الله في انتظار حل المشكله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "جاني ايميل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "داه ايميل بخصوص التوثيق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل تم رفع طلب للتوثيق؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كنت احاول بكل الطرق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام احنا بس بعد فك الحظر ان شاء الله هنرفع الطلب ونشتغل عليه لا تقلقي🙏"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بالانتظاااااار"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "باذن اللة بعد فك الحظر هنرفع طلب لا تقلق ان شاء اللة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وش صار معاكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed Khaled"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لا يوجد رد من ميتا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "والحل؟؟؟؟؟؟؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed Khaled"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هننتظر رد من ميتا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يحتاج وقت ؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كلموا الدعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed Khaled"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طريقة المتابعه معهم بتكون عن طريق تكت للدعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "و هذا الى تم بالفعل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للاسف ما فى خطوة متاحة غير ذلك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مافيه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "استعجال او اي شي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "والله بنرسلهم فعلا متقلقيش"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طولنا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بنتابع معاهم فعلا بإذن الله هيبقي فيه رد قريب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مو"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "معقوله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "٣ ايام ؟؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اليوم الرابع"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كيف مايردون ؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بنشيك معهم وناكد لحضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لسه ما وصل وارسلنا لهم لاجل استعجالهم بالامر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وش صااااارررر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مرحبا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بانتظار تحديث منهم وتم ارسال طلب لهم بالاستعجال منذ الصباح"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Toooo much"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "فااااضضضضييي محلي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ماعندي مواعيد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بنحاول والله قدر الامكان واحنا رفعنا الاستعجال بالصباح لمحاولة استعجال الرد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Asmaa.Hamdy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "من الواضح امامي انه تم رفض طلب التحقق لتوثيق حساب مدير الاعمال حيث انه لم يتم التحقق من االمستندات المرسله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Asmaa.Hamdy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "فضلا اعاده ارسال المستندات لمراجعتها"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مايهمني هذا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ابي تحتفون"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تفتحون الحظر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الي على الرقم !!!!!!!"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Asmaa.Hamdy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كما تم التوضيح لحضرتك بيتم فعلا رفع استعجال من جانبنا لا تقلق وان شاء الله يتم الرد وحل من قبل ميتا في اسرع وقت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ماصارت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ترا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لعبتوا باعصابي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "متى بيتصلح !!!"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تصرفوا !!!!؟؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Asmaa.Hamdy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بنعتذر لحضرتك جدا علي اي تسبب في تعطيل العمل الخاص بكم لكن احنا بالفعل بنقوم برفع استعجالات لهم لكن بالفعل جاري العمل عليه من قبل فريق ميتا وبنسبه كبير المشكله بتاخد معهم بعض الوقت ليتم حلها"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايش صار"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "عطني ابديت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Explain to them that we are facing a big problem"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مو ترسلون فقط reminder!"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مفيش مشكلة هيتم تحديثهم لمحاولة تعجيل الامر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الي ارسلت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ورني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟؟؟؟؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "verve-spa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "!؟؟؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "kholoud.hussien"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ارسلنا بالفعل من الساعه 11"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم ورحمة الله وبركاته عميلنا العزيز 🌹 يسعدنا تواصلكم معنا في أي وقت. في حال وجود أي استفسار، يرجى الضغط على زر \"بدء التواصل\"، وسنكون بخدمتكم على الفور."
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Powered by Bevatel Business Chat"
+    }
+  ]
+]

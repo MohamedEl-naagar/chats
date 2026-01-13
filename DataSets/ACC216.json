@@ -1,0 +1,3597 @@
+[
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Conversation opened. 1 unread message."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Skip to content"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "1 of 1,279"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Inbox"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "notifications@bevatel.com"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "1:00 AM (1 minute ago)"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "to me"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "It looks like this message is in Arabic"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مرحبا أريد الاستفسار عن خدمات بيفاتيل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل. Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كلمة السر لتحويلة ٨٥١٠"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لم نتلق اختيار صحيح 🛑"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل. Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الي مدسلينها خطأ"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لم نتلق اختيار صحيح 🛑"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل. Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مرسلينها"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لم نتلق اختيار صحيح 🛑"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل. Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "aya.hassan"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن الباسورد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "sJ7gcKL"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "aya.hassan"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن رقم الحساب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Acc2166"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "aya.hassan"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "جرب مرة اخرى الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "aya.hassan"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "جرب مرة اخرى الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نفس الشي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "aya.hassan"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن انى ديسك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "aya.hassan"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن انى ديسك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Second No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 5 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "..."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجى الانتظار، وسيقوم أحد أعضاء فريق بيفاتيل بيزنس شات بالرد عليكم قريبًا. نحن حالياً نتابع مع عملاء آخرين، ولكن نؤكد أنه سيتم الرد عليكم في أسرع وقت ممكن.، شكرا لتفهمكم🙏."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Asmaa.Hamdy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اهلا بك كيف اقدر اساعدك ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لو سمحتي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ابي اغير الميتا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لحسابنا الرئيسي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ماني عارفه انتو رابطينه على اي حساب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كيف اعرف؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للأسف بيانات حسابات مدير الأعمال ليس لنا أي صلاحية عليها نحن نفتح حساب مدير الأعمال عن طريق جهاز حضراتكم ليس من خلالنا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 10 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": ".."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجى الانتظار، وسيقوم أحد أعضاء فريق بيفاتيل بيزنس شات بالرد عليكم قريبًا. نحن حالياً نتابع مع عملاء آخرين، ولكن نؤكد أنه سيتم الرد عليكم في أسرع وقت ممكن.، شكرا لتفهمكم🙏."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اهلا بك كيف اقدر اساعدك ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كيف اسحب كل ارقام العملاء من الواتس"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "احتاج اسوي عليهم حمله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك تقصد المنصه ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يعني ارقام العملاء حاليا علي المنصه وحضرتك محتاجه ترسليلهم حمله صحيح؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "صح"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdelrahman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أثناء انشاء الحملة بيكون ظاهر خيار تحديد العملاء اللي هترسلي بهم سواء كل العملاء او عملاء بوسوم وهكذا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ابي اسوي لها تحميل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "karim nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تحميل ل اي بالظبط ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الامور واضحة لحضرتك ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "انزلهم اكسل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هتواصل مع حضرتك الان لتوضيح الامر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "استاذنك رقم للتواصل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك معي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Second No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 5 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نفس الرقم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بتواصل مع حضرتك الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الرقم غير متاح للتواصل استاذن حضرتك رقم للتواصل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك معي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "انتظرك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "0556031871"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الان بيتم التواصل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بحاول التواصل لكن لا يوجد رد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك ممكن ترسلي الرقم المحتاج الربط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "8003030305"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "رفض؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الرقم بالفعل يعمل واتساب لحساب اخر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كقدر اسويه؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "م"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الواتساب الخاص بهذا الرقم متاح مع حضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "على بيتافيل؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "8003030305 الواتساب الخاص بهذا الرقم متاح مع حضرتك الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك ممكن تدخل الكود"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اي كود"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك معي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "فصل النت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن نجرب بعد ساعه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ماوصل شي هنا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مفيش مشكلة فور الاتاحة استاذنك التواصل معانا مرة اخري"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن نجرب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "موجود؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أهلا بحضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نقدر نجرب مرا ثانيه؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بالتأكيد دقائق وأكون مع حضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن زوهو ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مافهمت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هرسل لحضرتك لينك ندخل من خلاله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "في انتظارك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "https://join.zoho.sa/8798831005"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نضغط علي share"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مايضغط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بتحط كول؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الرقم عليه رد آلي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اتصلت بحضراتكم للتأكيد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يجب ايقافه لاستقبال مكالمة دولية من ميتا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بها كود تفعيل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نقدر رساله؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "جربنا من قبل ارسال رسالة نصية وماوصلت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لا يمكن ارسال الكود أكثر من مرتين يوميا لتجنب حظر الرقم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كيف اقفله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن نتواصل مع قسم الكول سنتر الخاص بحضراتكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب هم لما ربطوه مااخذو كود كيف"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أول مرة ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مين اللي ربطه ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "موظف طلع من عندنا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مع مقسم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل تم استخدامه بعد ربطه ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايه تجي الرسايل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "عليه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أنا لا أعلم كيف تم ربطه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لكنه لا يعمل ويجب تفعيله بشكل صحيح"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب وش الحل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نحتاج ايقاف الرد الآلي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ماعرفت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب ننتظر حتي يتم التواصل مع المتخصص في الأمر أو مزود الخدمة الخاص بكم ونقوم باعادة الربط؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك جربت كام مرة ارسال الكود اليوم ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بس مره"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن نجرب مرة واحدة أخري"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لو تريد ذلك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "واتس صح"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لا sms"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مافي الا واتس هالرقم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لا يمكن استقبال الكود علي الواتساب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للأسف لازم مكالمة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام بتواصل معهم وارجع لك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تحت أمرك أي وقت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 10 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اسوي ازاله صلاحيه من هنا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لم يتم الاختيار بشكل صحيح يرجي اعادة الاختيار من السؤال التالي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": ".."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الوو"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Ahmed Hesham"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اهلا بك كيف اقدر اساعدك ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نلغيه من هنا؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Ahmed Hesham"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لحظات وسيتم تحويلك للقسم المختص"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الو"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اهلا بك معك فريق البيزنس شات كيف اقدر اساعدك ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Second No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 5 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ضروري"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجى الانتظار، وسيقوم أحد أعضاء فريق بيفاتيل بيزنس شات بالرد عليكم قريبًا. نحن حالياً نتابع مع عملاء آخرين، ولكن نؤكد أنه سيتم الرد عليكم في أسرع وقت ممكن.، شكرا لتفهمكم🙏."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "احتاج يتم ربطه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الو"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجي توضيح طلب حضراتكم فضلا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ارجع اربط الواتس اب ببيفاتيل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام ممكن توضيح الرقم المراد ربطه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "8003030305"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب حاليا الرقم مازال عليه حساب واتساب وهذا يعني أننا بنحتاج حساب الفيسبوك المربوط عليه الرقم يكون متاح عشان ننقل الرقم إلى بيفاتيل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "موجود"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "قصدك هو الحين مع مقسم؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تم فك الربط من جانبهم حسب الايميل المرسل ولكن الرقم مربوط على حساب الفيسبوك واللى من خلاله يتم الربط مع اي مزود خدمة إذا كان مقسم أو غيره"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب الفيس بوك كيف افكه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مفتوح عندي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هنحتاج ندخل من خلال اني ديسك علي الحساب لنقوم بالنقل أو حذف الرقم وربطه علي بيفاتيل ومن المحتمل نحتاج استقبال مكالمة دولية علي الرقم لاتمام الربط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "جرب يضبط بدون مكالمه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام دقائق وبدخل مع حضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "فضلا قبول الطلب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل هذا الايميل متاح ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تم ارسال بريد تأكدي من ميتا الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لازم اتصال؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بهذا الشكل للاسف هنحتاج نستقبل مكالمة دولية على الرقم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب دقايق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام فى انتظار حضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بيضبط كذا؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام اذا المكالمات بتصل لشخص واحد وبدون وجود رد صوتى عليها اذا بنقدر نستقبل بلا مشاكل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اذا الرقم مع حضرتك الان وتحويل المكالمات عليك فقط بجرب من خلالى الاتصال قبل ارسال المكالمة الدولية من ميتا لنتأكد ان كل شئ مضبوط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ثواني بس يسوون الرقم ونجرب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام فى انتظار تأكيد من حضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "+9668003030305"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "انا هجرب الان الاتصال حتى اتأكد ان المكالمة على الرقم بتصل لحضرتك ثم بنجرب مكالمة ميتا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "جربت الاتصال على الرقم ولكن ظهر رد صوتى لاختيار اللغة والخدمات والمكلمة من ميتا لا يمكنها اختيار اوالضغط على ارقام محددة حتى تصل المكالمة عبارة عن صوت يوضح فيه الكود مباشرة ويقوم بإعادته عدة مرات"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لذلك بنحتاج ايقاف الرد الصوتى الموجود على الرقم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كلمتهم انتظر ردهم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل تم ضبط الرقم ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للحين لسا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام فى انتظارك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للاسف الدوام انتهى لذلك من الممكن غدا عند ضبط الرقم تواصلى معنا لنربط الرقم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يعطيك العافيه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "فى الوقت الحالى"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الشكر لله هذا واجبي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "omar mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكراً لتواصلك مع بيفاتيل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ًو نتمنى لك يوما سعيدا"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجى الانتظار، وسيقوم أحد أعضاء فريق بيفاتيل بيزنس شات بالرد عليكم قريبًا. نحن حالياً نتابع مع عملاء آخرين، ولكن نؤكد أنه سيتم الرد عليكم في أسرع وقت ممكن.، شكرا لتفهمكم🙏."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الى"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الو"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اهلا بك كيف اقدر اساعدك ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "احتاج اربط الواتس اب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الان ضروري"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "المكالمات كلها على رقمي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايه الرقم اللي حضرتك عايز تربط عليه ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "8003030305"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "انتظر معي لمدة دقيقة من فضلك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "معي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الو"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مع حضرتك لحظات من فضلك يتم العمل على حل المشكلة الخاصة بكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مين مدير حسابنا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "عذرا على التاخير"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الرقم بيحتاج مكالمة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "محتاجين دلوقتي رقم متاح عشان نستقبل عليه مكالمة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الو"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "انا دلوقتي محتاج من حضرتك اني استقبل مكالمة على الرقم دا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "على هالرقم 8003030305؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل الرقم دا عليه اي تحويله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "متاح تستقبلي عليه مكالمة دلوقتي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هنبعت دلوقتي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وصلت مكالمة دلوقتي ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "306579"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كده احنا استقبلنا كول والرقم جاهز دلوقتي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "محتاج any desk دلوقتي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "عذرا على التاخير"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "فتح ترا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يحتاج شي ثاني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقبلي تاني لانه فصل اول مره"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "دلوقتي حساب مدير الاعمال يوجد به 2 وابا فاضيين"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مافهمت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "خلاص؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل هو الحساب الصحيح ام يوجد حسابات اخرى ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بس كذا تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يعطيك العافية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل تم حل المشكلة ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايه فتح"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام سيتم تحويل للقسم المختص"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed Mawad"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مساء الخير ازاي اقدر اساعد حضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed Mawad"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حالا بحولك للقسم المتابعه لمتابعه تجديد الخدمه مع حضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "المشكله رجعت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nesreen.Hegazy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تم التواصل مع أ/ عهود بخصوص التجديد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مافهمت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nesreen.Hegazy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هيتم تحويلكم للقسم المختص الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الواتس رجع فصل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nesreen.Hegazy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام هحول حضرتك الان علي الدعم لمتابعة المشكلة و حلها"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن حضرتك تنتظري 10 دقائق وتجربي تاني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للحين"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "متاح any desk"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وارجوا فتح حساب مدير الاعمال الذي مربوط به الرقم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هو دا الرقم مظبوط ؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مكالمه اذا بتحطين تحقق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقبلي any desk"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وصلك كود ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "+9668003030305"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب هنبعت الكود دلوقتي مره تانيه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل متاح استقبال الكود"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لحظه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام هجرب تاني دلوقتي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "انتظري"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام منتظر حضرتك اول ما تبقي جاهزة بلغيني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "جربي الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وصل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقبلي ال anydesk"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "قبلت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وصلك الكود ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للحين"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك موقفه ال IVR"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هو يعلق؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اه احيانا يا فندم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طب احنا مش هنقدر نجرب اكتر من كده النهارده"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن ننتظر تاني لبكره نجرب تاني عشان ميحصلش حاجه للرقم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nour"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لا يا فندم مكانش فيه مشكلة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ان شاء الله كده تمام اشتغل ومش هيفصل تاني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لا مربوط يا فندم دي كانت مشكلة من meta فقط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اي استفسار اخر عند حضرتك الى الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 10 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Powered by Bevatel Business Chat"
+    }
+  ]
+]

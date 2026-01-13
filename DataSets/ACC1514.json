@@ -1,0 +1,3107 @@
+[
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Conversation opened. 1 unread message."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Skip to content"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "1 of 1,284"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Inbox"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "notifications@bevatel.com"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "1:08 AM (1 minute ago)"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "to me"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "It looks like this message is in Arabic"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "update_attintion"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "عزيزي عميل بيفاتيل ،"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود أن نعلمكم بأنه سيتم إجراء تحديث للنظام اليوم في الفترة من الساعة 12 منتصف الليل وحتى الساعة الواحدة صباحاً. نأمل منكم توقع بعض التأثيرات المؤقتة على بيفاتيل بيزنس شات خلال هذه الفترة."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نشكركم على تفهمكم، ونعدكم بأننا نعمل دائمًا على تحسين خدماتنا لتلبية احتياجاتكم."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Dear Bevatel Customer,"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "We would like to inform you that a system update today and will be conducted from 12 midnight until 1 AM. Please expect some temporary impacts on Bevatel Business Chat dashboard during this period."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Thank you for your understanding . We assure you that we are always working to enhance our services to meet your needs."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "eid al_adha 2024"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "عميلنا العزيز، نهنئكم بحلول عيد الاضحى المبارك،و كل عام وأنتم بخير."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إخباركم أنه يمكنكم التواصل مع فريق الدعم الفني لدى بيفاتيل على مدار الساعة خلال إجازة العيد التي تبدأ من يوم السبت الموافق 15 حتى يوم الاربعاء 19 يونيو 2024. وذلك على أن تعاود إدارات بيفاتيل المختلفة استقبال طلباتكم مُجدداً بدءاً من يوم الخميس الموافق 20 يونيو 2024."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وفي حالة وجود أي مشاكل فنية تتعلق بخدمات وحلول بيفاتيل، يمكنكم التواصل مع فريق دعم بيفاتيل : 966920007031"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أو عبر البريد الإلكتروني : Support@bevatel.com وإذا كان لديكم أي استفسارات قبل بدء إجازة عيد الاضحي، لا تترددوا أبدا في التواصل معنا، فنحن نرحب باستفساراتكم في أي وقت."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كل عام وأنتم بخير عيد اضحى مبارك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أطيب التحيات"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "‏شكرا لك على تواصلك مع akas water.. من فضلك أخبرنا كيف يمكننا خدمتك."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل. Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل. Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "📝مدير الحساب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجي الانتظار و سيقوم مسؤل الحساب بالرد عليكم بعد لحظات."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل هذا التقييم منكم ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كلمتني تسالني عن بعض التقييمات وبعدين ارسلت هذي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم مظبوط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اكيد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ده اجراء روتيني فقط لضمان رضاء العملاء دائما"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب اول شي بعرف بنفسي اسمي مرام موظفه جديده مع اكاس لي شهر تقريبا ،لو ماتم التجاوب مع التقييم الان هل راح يروح اشتراك قادم مثلا ؟ ومتى يتم التجديد معاكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لا هو مش هيروح الاشتراك القادم هو بس مع التقييم هيتم اضافة خصم للتجديد القادم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "موعد التجديد القادم 29-10-2024"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Ramy Ramsis"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وايضا عند اضافه تقييم علي g2"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Ramy Ramsis"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "https://www.g2.com/products/bevatel/reviews"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Ramy Ramsis"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "فضلا ارسال اسكرين شوت من التقييم علي g2 حتي يتم اضافه الخصم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "zainab Mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "https://invoice.bevatel.com/portal/bevatel/secure?CEstimateID=2-da0d96057c03b00a6da8fa52407b0b32790570621722c82ce66f19621fd96fc83af5510713145ae918e730d2b7d642f9c7b0b13801902f5b56687214c82a95eb11e80a707f5b3196"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "zainab Mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Second No Response.Ar"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "security"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "عملائنا الأعزاء، حرصًا منا على نجاح شراكتنا المستمرة، نود إعلامكم بأنه يتم تحديث أنظمة بيفاتيل لتفعيل مستوى أفضل لأمان عملائنا وفقاً لمعايير وضوابط الأمن السيبراني. بناءً عليه، سيتم إرسال إيميلات لإعادة ضبط كلمة المرور الخاصة بكم للحفاظ على أمان حساباتكم."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نأسف على أي إزعاج قد يسببه هذا الإجراء، ونقدّر تفهمكم. 🙏"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرًا لاختياركم بيفاتيل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تحياتي ، نود أن نذكرك بتاريخ تجديد اشتراكك في خدمات بيفاتل. يرجى ملاحظة أننا أرسلنا فاتورة تجديد الاشتراك المطلوبة إلى عنوان بريدك الإلكتروني المسجل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اهلاً شكراً لتواصلك مع مياه أكاس كيف نقدر نخدمك ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اهلا متى جا الايميل معليش ؟ ايش الوقت ؟ وعلى اي ايميل بالضبط فيه كثير"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "سيتم المتابعة مع المالية و التواصل مع حضرتك"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لم يتم التواصل حتى الآ٫ ..بانتظاركم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل. Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم و رحمة الله و بركاته"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كيف الحال"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تفضل كيف اقدر اساعد؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Second No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تواصلتو معاي بخصوص فاتوره تجديد وماجاوبتوني على اي ايميل شاركتوها"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "zainab Mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن رقم الاكونت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "من فين اطلع رقم الاكاونت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن اسم الشركة؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شركه أكاس للمياه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "https://invoice.bevatel.com/portal/bevatel/secure?CEstimateID=2-da0d96057c03b00a6da8fa52407b0b32790570621722c82c4c9f27a9286f57fbd60a75142a9d6ad118e730d2b7d642f9c7b0b13801902f5b56687214c82a95eb11e80a707f5b3196"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Second No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "والدفع للتجديد لابد يحصل قبل ٣٠ اكتوبر صحيح"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "صحيح"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "zainab Mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أقدر أساعدك في شئ أخر؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لا يعطيك العافيه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "zainab Mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل. Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "📝مدير الحساب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجي الانتظار و سيقوم مسؤل الحساب بالرد عليكم بعد لحظات."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "zainab Mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "zainab Mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كيف اقدر اساعدك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "سيتم التجديد معاكم باذن الله لكن السداد بيكون خلال الاسبوع القادم باذن الله..ماراح يأثر على شي صحيح"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "zainab Mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هو للاسف الخدمة بيتم وقفها تلقائي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لحين التجديد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب تتوقف لكن ماتتاثر البيانات الي فيه صحيح؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لو سددنا الاسبوع الجاي يرجع كل شي زي ماهو"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "zainab Mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مظبوط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "zainab Mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أقدر أساعدك في شئ أخر؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Second No Response.Ar"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "zainab Mostafa"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم، مرحبًا. يرجى العلم أن باقة اشتراككم في خدمات بيفاتيل قد نفذت. نذكركم فضلًا بتجديد الاشتراك في أقرب وقت ممكن تفاديًا لانقطاع الخدمات."
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم، مرحبًا. عفوًا، نود إخطاركم أنه بعد انقضاء فترة السماح وميعاد تجديد الاشتراك، قد تم إيقاف الخدمة. شكرًا لتفهمكم."
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "📝مدير الحساب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 📝مدير الحساب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجى الانتظار، وسيقوم مدير الحساب بالرد عليكم قريبًا. نحن حالياً نتابع مع عملاء آخرين، ولكن نؤكد أنه سيتم الرد عليكم في أسرع وقت ممكن.، شكرا لتفهمكم🙏."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hutaf.Alohali"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مرحباً ،"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "معك هتاف – من قسم مدير الحساب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تسعدني خدمتك، تفضل كيف أقدر أساعدك؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اهلا حياك الله استاذ هتاف ..عشان تتعرف علي معاك مرام ..سابقا كانت تشتغل معاكم موظفه من طرفنا اسمها فاطمه وانا البديله لها ..حابه اعرف منكم انتم رابطين رقمنا الموحد للواتس عندكم ؟؟ او كيف ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hutaf.Alohali"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اهلا وسهلا مرام تمام خليني بشيك ع الاكونت وارجع لك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hutaf.Alohali"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الي واضح لي انه الخدمة موقفه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اعرف انها موقفه ..لكن اكتشفت اليوم ان فيه ايقونه بتطبيقي تفتح واتس آب على رقمي الموحد..وانا مايطلع لي اي صلاحيه لدخول هذا الرقم ..اجل فين جالسه تروح الرسايل ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لذلك اسألكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل كان الررقم الموحد معاكم ولذلك حصل هذا التوقف لان متوفقين معكم ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هذا الواتس"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hutaf.Alohali"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "دقايق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "معاكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hutaf.Alohali"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بالفعل الرقم مازال مربوط بالمنصه لدينا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب كيف يكون مربوط للآن والاشتراك كتوقف ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "متوقف *"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hutaf.Alohali"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لان للان الاشتراك غير ملغي وماتم فك ربط الرقم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كيف غير ملغي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وقفت الاشتراك من سنه ٢٠٢٤ هذا مايعتبر الغاء"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "واذا حصل فك ربط الرقم اصير اقدر اسجل دخول عليه بالواتس آب انا ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hutaf.Alohali"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الامور واضحه ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hutaf.Alohali"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هل راح يتم التجديد ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لا مو واضحه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هذا انا جالسه اسال"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hutaf.Alohali"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Second No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 5 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم احتاج منكم عرض سعر حول اعاده الاشتراك والممميزات الي يقدمها البرنامج كاملا وتفاصيله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجى الانتظار، وسيقوم أحد أعضاء فريق بيفاتيل بيزنس شات بالرد عليكم قريبًا. نحن حالياً نتابع مع عملاء آخرين، ولكن نؤكد أنه سيتم الرد عليكم في أسرع وقت ممكن.، شكرا لتفهمكم🙏."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Mohamed matwly"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اهلا بك كيف اقدر اساعدك ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك معي ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "معك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم احتاج منكم عرض سعر حول اعاده الاشتراك والممميزات الي يقدمها البرنامج كاملا وتفاصيله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nehal Bahyeldin"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هلا وغلا. شكرآ لتواصلك مع فريق مدراء الحساب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "معك نهال تسرني مساعدتك🌷"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nehal Bahyeldin"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لنفس الحساب acc1514"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "فتم الغاء المنصة بشكل كامل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nehal Bahyeldin"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لان عدم التجديد كان من تاريخ 28/12/2024"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nehal Bahyeldin"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "فهيتم الاتصال بحضرتك من خلال قسم المبيعات لعرض كل شيء يخص منصة البزنس شات"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nehal Bahyeldin"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الاتصال يتم ع نفس الرقم ؟+966558383830"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nehal Bahyeldin"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لو في تعديل ف رقم الجوال بس بلغني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايوه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Nehal Bahyeldin"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام هيتم الاتصال بحضرتك ان شاء الله خلال اليوم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 10 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "سلان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجى الانتظار، وسيقوم أحد أعضاء فريق بيفاتيل بيزنس شات بالرد عليكم قريبًا. نحن حالياً نتابع مع عملاء آخرين، ولكن نؤكد أنه سيتم الرد عليكم في أسرع وقت ممكن.، شكرا لتفهمكم🙏."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ابي الغي ارتباط رقمي ٩٢٠٠٠٨٩٤٥ رقم الحساب Acc1514"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لان لسا عملائي يرسلون على الرقم وانا فصلت الاشتراك من مده"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم اهلا بحضرتك عشان تقدر تفصل الرقم بشكل نهائي حضرتك تقوم بحذف حساب واتساب من مدير الاعمال نفسه الفيسبوك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لو فيه فديو توضيخي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ح*"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ياليت ترسله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اي استفسار اخر عند حضرتك الى الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نود إبلاغكم بأنه سيتم إغلاق المحادثة تلقائيًا خلال 10 دقائق في حال عدم تلقي أي رد منكم. لا تترددوا في التواصل معنا إذا كنتم بحاجة إلى مزيد من المساعدة!"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجى الانتظار، وسيقوم أحد أعضاء فريق بيفاتيل بيزنس شات بالرد عليكم قريبًا. نحن حالياً نتابع مع عملاء آخرين، ولكن نؤكد أنه سيتم الرد عليكم في أسرع وقت ممكن.، شكرا لتفهمكم🙏."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم صباح الخير انا حابه افصل الرقم من المساحه عندكم ..ابي الرقم ٩٢٠٠ يكون اتصال فقط لخدمه العملاء دون رسائل واتساب ..قلتو لي اسجل دخول بالفيسبوك واحذفه من هناك..سجلت دخول باحد حساباتنا ولا لقيت فيه ايقونه واتس اصلا او رابط واتس عشان احذفه..ابي اعرف منكم حسابي كان على اي حساب فيسبوك تحديدا..واذا تقدرون تلغون الارتباط انتم لان رافض من جهتي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdelrahman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اهلا بحضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بخصوص طلب حذف الرقم من خلالنا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "برجاء ارسال الطلب علي الإيميل التالي حتي يتم المتابعة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "businesschat@bevatel.com"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يجب أولا الفتح علي حساب مدير الأعمال الصحيح"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وفتح المنصة من ايميل الأدمن حتي تستطيع حذف الرقم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مع العلم ستخسر جميع المحادثات التي وصلتك عليه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايه ما اعرف حساب مدير الاعمال ايش"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هذا موضوعي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "https://business.facebook.com/business/loginpage/?next=https%3A%2F%2Fbusiness.facebook.com%2F%3Fnav_ref%3Dbiz_unified_f3_login_page_to_mbs&login_options%5B0%5D=FB&login_options%5B1%5D=IG&login_options%5B2%5D=SSO&config_ref=biz_login_tool_flavor_mbs"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Hadeer Othman"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هذا اللينك هو الخاص بحساب مدير الاعمال"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "First No Response.Ar"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقدر اساعدك في شئ اخر ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لا راح اتواصل معكم بكره باذن الله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "في انتظار حضرتك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Amira Elzeiny"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكراً لتواصلك مع بيفاتيل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ًو نتمنى لك يوما سعيدا"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "السلام عليكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مركز خدمة عملاء بيفاتيل يرحب بكم. يرجي اختيار لغة التواصل."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Welcome to Bevatel support center. Please choose your language."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "العربية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "أختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "للتاكيد هل ترغب باختيار قسم 🛠️ الدعم الفني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "نعم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اختر القسم المطلوب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "البيزنس شات 💬"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Main Support AR - CLONE - CLONE - CLONE"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "يرجى الانتظار، وسيقوم أحد أعضاء فريق بيفاتيل بيزنس شات بالرد عليكم قريبًا. نحن حالياً نتابع مع عملاء آخرين، ولكن نؤكد أنه سيتم الرد عليكم في أسرع وقت ممكن.، شكرا لتفهمكم🙏."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "من هنا احذف صحيح ؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "سجلت دخول بالحساب وطالع لي كذا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ابعتلي any desk"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايش؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اذا اخترت ازاله خلاص يختفي الواتساب على رقمي؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بتتعمل من حساب مدير الاعمال"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طييب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وهذا انا ارسلك الصوره"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اقولك سجلت دخول بحساب مدير الاعمال"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "زي ماهو واضح"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وطالع لي بيفاتيل شات ورقمي معاكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "من هنا الإزاله خلاص؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وايش الفرق من الي باللوون الرصاصي والي فوقها ؟ الي فوقها حق انستقرام صحيح ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الو"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ارجو الرد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممكن حضرتك تدخل على الرابط دا وتعتلي صورة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "https://business.facebook.com/business/"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وهل لما ازيل تنزال فوري الواتس معاكم؟ ام ياخذ وقت للقبول والتنفيذ"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تبعتلي*"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كذا؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هذا ليس حساب مدير الاعمال"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كيف ماهو هو ؟ الا هو طالع لي حساباتكم ونشطه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اضغط على ابدا الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اجل ايش هو حساب المدير ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "استأذن حضرتك تبعتلي any desk"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هو دا بالظبط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "انا كنت ادخل على حسابين فيسبوك قبل كذا مايطلع لي اي ارتباط مع بيفاتيل وقلتو لي انو ماهو هذا الحساب..وهذا حساب مديرنا الرسمي وموجود فيه الارتباطات الي قلتو لي الانستقرام والمحادثه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايش any desk هذا ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وليه تحتاجونه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "https://anydesk.com/en"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هذا هو تطبيق ال any desk"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "استاذن حضرتك تقول بتحميله وتفتحه وتبعتلي الرقم اللي يظهرلك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "امس قلتو لي نقدر ندخل معك عن بعد ونزيله..او تقدري تزيلينه انتي مافي مشكله ..دامه طلع لي خلاص انا ازيله بس احتاج التأكيد منكم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايش الهدف وضح لي ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "any desk يتيح لي ان ادخل معك عن بعد"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اي طيب انا ازيله خلاص ليش مهم تدخلو الحين؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بجوار نظره عامة على الحساب اضغطي على الصورة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كذا ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "معك يا فندم مبظوط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مافي صوت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مافي صوت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "كذا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "."
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "عشان نقدر نساعد حضرتك بشكل اسرع يا ريت خضرتك تحملي برنامج any desk وتبغليني بالكود اللي فيه علشان حضرتك متبعتيش الخطوات اللي بالشكل السليم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب يا استاذي انت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اتمنى تجاوب على اسألتي اولا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "من اليوم اسالك انا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ايش الهدف ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ماني فاهمه ليه يعني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تبي تزيله انت عني؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هذا الهدف؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ولا ايش بالضبط"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وضح لي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "وفهمني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "عشان اعرف اتعاون معك بسرعه وكفاءه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لاني جالسه اسال وانت تتجاهل اسالتي وتطلبني الخطوة الي بعدها"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "any desk يتيح اني ادخل عن بعد واحذف الرقم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لحظات"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لان حضرتك متعبتيش الخطوات اللي قلتها بشكل صحيح وحنى الان لم تدخلي على حساب business manger انتي الان على حساب ال ads manger"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هنا المفروض يكون business manger وليس ad manger"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "جالسه احاول بالتطبيق كذا يظهر لي رغم اني اوافق على التحديث"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك بتضغطي على update ولا يظهر شيئ بعد كده"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "1274951118"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "فتحته"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "هذا الرقم الي ظاهر لي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام ؟ دخلت"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لحظات هبعتلك ملف لكيفية فتح الany desk على mac لان mac بتكون قافلة الصلاحية"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Attachment [Click here to view]"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام بانتظارك يا فندم"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شوف الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شيك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام ولالا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الايميل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "جالك رسالة على الايميل"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حق موظفه سابقه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مافي خيار ثاني؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لا للاسف ما في اختيار ثاني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "دقيقه خلك معاي"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "دقايق"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تمام بانتظارك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "دخلته ثاني"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "جرب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "ممتاز"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "الان تقدر تزيله؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "انا باكد على حضرتك انه في حالة حذف كل المحادثات هتتحذف نهائيا"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "احذف الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مافي مشكله"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "احذف"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "برجاء كتابة كلمة السر"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تم؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "تم الحذف بنجاح"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اي استفسار اخر عند حضرتك الى الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "طيب وبالنسبه للانتسقرام ؟ هل هو نفس الشي ؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "حضرتك محتاجه تحذفي الانستقرام ؟؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "انا بسال بس هو كمان زي الواتس؟"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "مضاف وله مساحه كمان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لا الطريقة مختلفة"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لا خلاص يعطيك العافيه خليه"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "بس شكرا لكك"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Abdullah.Fathy"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "اي استفسار اخر عند حضرتك الى الان"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "akas-water"
+    },
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "لا يعطيك العافيهه"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "شكرا لتواصلكم معنا Thank you for contacting us"
+    }
+  ],
+  [
+    {
+      "role": "user",
+      "sender": "Agent",
+      "content": "Powered by Bevatel Business Chat"
+    }
+  ]
+]
